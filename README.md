@@ -316,4 +316,4 @@ The GUI listens on a unix socket and the helper starts OpenVPN with `--managemen
 
 ## License
 
-GPL-2.0-or-later. See [LICENSE](LICENSE).
+Kassites Academy
