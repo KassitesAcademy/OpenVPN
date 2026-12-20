@@ -1,0 +1,13 @@
+#!/usr/bin/python3
+"""Launcher; works from a source checkout and when installed."""
+import os
+import sys
+
+here = os.path.dirname(os.path.realpath(__file__))
+src = os.path.join(here, "src")
+if os.path.isdir(os.path.join(src, "ovpn_desktop")):
+    sys.path.insert(0, src)
+
+from ovpn_desktop.app import main  # noqa: E402
+
+sys.exit(main())

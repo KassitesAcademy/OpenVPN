@@ -1,0 +1,524 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ovpn-desktop package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ovpn-desktop\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 04:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ovpn_desktop/controller.py:79
+msgid "Cannot import this file"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:88
+msgid "Import failed"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:100 src/ovpn_desktop/controller.py:140
+#, python-format
+msgid "Line %d: “%s” is not allowed in a profile."
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:112
+#, python-format
+msgid "Delete “%s”?"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:113
+msgid "The profile and its saved password will be removed."
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:114
+msgid "Delete"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:126
+msgid "Saved password removed"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:142
+msgid "This profile cannot be used"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:198 src/ovpn_desktop/ui/window.py:55
+#: src/ovpn_desktop/ui/tray.py:59
+msgid "Connected"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:200
+msgid "Connection lost"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:200
+#, python-format
+msgid "Reconnecting to %s…"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:206 src/ovpn_desktop/ui/window.py:58
+msgid "Connection failed"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:247
+msgid "Authentication failed"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:276 src/ovpn_desktop/ui/dialogs.py:120
+#: src/ovpn_desktop/ui/dialogs.py:138
+msgid "OK"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:290
+msgid "Sign-in required"
+msgstr ""
+
+#: src/ovpn_desktop/controller.py:290
+msgid "Complete the sign-in in your browser."
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:52
+msgid "Disconnected"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:53
+msgid "Waiting for authorisation…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:54 src/ovpn_desktop/ui/tray.py:59
+msgid "Connecting…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:56
+msgid "Connection lost, reconnecting…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:57 src/ovpn_desktop/ui/window.py:453
+#: src/ovpn_desktop/ui/tray.py:60
+msgid "Disconnecting…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:62
+msgid "Resolving server name"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:63
+msgid "Opening connection"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:64
+msgid "Contacting server"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:65
+msgid "Authenticating"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:66
+msgid "Receiving settings"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:67
+msgid "Setting up the tunnel"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:68
+msgid "Adding routes"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:69
+msgid "Waiting for sign-in"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:70
+msgid "Starting"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:157
+msgid "Add profile (.ovpn)"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:162 src/ovpn_desktop/ui/dialogs.py:293
+msgid "Preferences"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:162
+msgid "About"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:167 src/ovpn_desktop/ui/tray.py:76
+msgid "Quit"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:204
+msgid "No VPN profiles yet"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:207
+msgid ""
+"Import the .ovpn file from your VPN provider or administrator.\n"
+"You can also drop the file onto this window."
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:210
+msgid "Import profile…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:245
+msgid "Activity"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:246
+msgid "Log"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:247
+msgid "Profile"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:264
+msgid "Connected for"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:265
+msgid "Downloaded"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:266
+msgid "Uploaded"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:267
+msgid "Your VPN address"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:293
+msgid "Copy"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:293
+msgid "Save…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:305 src/ovpn_desktop/ui/window.py:388
+msgid "Rename…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:306 src/ovpn_desktop/ui/window.py:388
+msgid "Edit configuration…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:307 src/ovpn_desktop/ui/window.py:389
+msgid "Forget saved password"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:308 src/ovpn_desktop/ui/window.py:389
+msgid "Delete profile"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:450 src/ovpn_desktop/ui/dialogs.py:67
+msgid "Connect"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:453
+msgid "Disconnect"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:525
+msgid "Save log"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:525 src/ovpn_desktop/ui/dialogs.py:255
+msgid "Save"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:525 src/ovpn_desktop/ui/window.py:573
+#: src/ovpn_desktop/ui/dialogs.py:67 src/ovpn_desktop/ui/dialogs.py:120
+#: src/ovpn_desktop/ui/dialogs.py:137 src/ovpn_desktop/ui/dialogs.py:189
+#: src/ovpn_desktop/ui/dialogs.py:236 src/ovpn_desktop/ui/dialogs.py:254
+msgid "Cancel"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:538 src/ovpn_desktop/ui/dialogs.py:195
+msgid "Name"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:540 src/ovpn_desktop/ui/dialogs.py:199
+msgid "Server"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:542
+#, python-format
+msgid "… and %d more"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:543
+msgid "Device"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:545
+msgid "Sign-in"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:545
+msgid "Username and password"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:547
+msgid "Runs commands"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:547
+msgid "Yes, approved"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:547
+msgid "Yes, not approved yet"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:548
+msgid "Stored in"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:572
+msgid "Choose an OpenVPN profile"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:573 src/ovpn_desktop/ui/dialogs.py:189
+msgid "Import"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:575
+msgid "OpenVPN profiles"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:580
+msgid "All files"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:601
+msgid "Rename profile"
+msgstr ""
+
+#: src/ovpn_desktop/ui/window.py:601
+msgid "New name"
+msgstr ""
+
+#: src/ovpn_desktop/ui/graph.py:76
+msgid "Download"
+msgstr ""
+
+#: src/ovpn_desktop/ui/graph.py:77
+msgid "Upload"
+msgstr ""
+
+#: src/ovpn_desktop/ui/tray.py:60
+msgid "Reconnecting…"
+msgstr ""
+
+#: src/ovpn_desktop/ui/tray.py:61
+msgid "Not connected"
+msgstr ""
+
+#: src/ovpn_desktop/ui/tray.py:73
+msgid "Open window"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:50
+msgid "Show or hide"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:61
+msgid "Private key password"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:63
+msgid "Sign in to the VPN"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:65
+#, python-format
+msgid "%s credentials"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:71
+msgid "The server rejected the credentials. Please try again."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:82
+msgid "Username"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:89
+msgid "Password"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:99
+msgid "Remember in the system keyring"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:105
+msgid "One-time codes cannot be remembered"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:154
+msgid "runs a program as administrator"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:155
+msgid "loads native code as administrator"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:156
+msgid "allows scripts to run"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:157
+msgid "conflicts with the management channel used by this app"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:158
+msgid "changes how the process runs"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:159
+msgid "writes its own log file"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:160
+msgid "writes files as administrator"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:161
+msgid "changes the working directory"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:162
+msgid "includes another file"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:189
+msgid "Import profile"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:204
+msgid ""
+"Files referenced by the profile were not found next to it and were not "
+"imported:"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:208
+msgid "Some referenced files are too large and were skipped."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:210
+msgid "These options were switched off because this app manages them itself:"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:215
+msgid "This profile runs commands with administrator rights"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:216
+msgid ""
+"Only continue if you got it from someone you trust, such as your employer or "
+"VPN provider. A malicious profile can take over this computer."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:221
+msgid "I trust this profile and allow it to run these commands"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:236
+msgid "Approve commands?"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:236
+msgid "Allow and connect"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:241
+msgid ""
+"This profile has changed or has not been approved yet. It wants to run the "
+"following with administrator rights:"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:253
+msgid "Edit configuration"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:294
+msgid "Close"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:319
+msgid "Start when I log in"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:320
+msgid "Start minimised to the tray"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:321
+msgid "Keep running in the tray when the window is closed"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:322
+msgid "Desktop notifications"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:326
+msgid "Automatic"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:326
+msgid "Always use systemd-resolved"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:326
+msgid "Leave DNS alone"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:331
+msgid "DNS handling"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:336
+msgid "None"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:342
+msgid "Connect automatically on start"
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:345
+msgid "Saved passwords are kept in your system keyring."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:346
+msgid "No keyring available: passwords cannot be saved."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:358
+msgid ""
+"A graphical client for OpenVPN on Debian and Ubuntu.\n"
+"Talks to OpenVPN through its management interface."
+msgstr ""
+
+#: src/ovpn_desktop/ui/dialogs.py:362
+msgid "OpenVPN documentation"
+msgstr ""
+
+#: src/ovpn_desktop/app.py:76
+#, python-format
+msgid "No such profile: %s\n"
+msgstr ""

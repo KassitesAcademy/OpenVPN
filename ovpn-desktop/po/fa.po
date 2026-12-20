@@ -1,0 +1,381 @@
+# Persian translation for OVPN Desktop.
+msgid ""
+msgstr ""
+"Project-Id-Version: ovpn-desktop 1.0.0\n"
+"Language: fa\n"
+"PO-Revision-Date: 2026-12-20 12:00+0000\n"
+"Last-Translator: OVPN Desktop\n"
+"Language-Team: Persian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Cannot import this file"
+msgstr "وارد کردن این فایل ممکن نیست"
+
+msgid "Import failed"
+msgstr "وارد کردن ناموفق بود"
+
+#, python-format
+msgid "Line %d: “%s” is not allowed in a profile."
+msgstr "خط %d: «%s» در پروفایل مجاز نیست."
+
+#, python-format
+msgid "Delete “%s”?"
+msgstr "«%s» حذف شود؟"
+
+msgid "The profile and its saved password will be removed."
+msgstr "پروفایل و گذرواژه‌ی ذخیره‌شده‌ی آن حذف خواهند شد."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Saved password removed"
+msgstr "گذرواژه‌ی ذخیره‌شده حذف شد"
+
+msgid "This profile cannot be used"
+msgstr "این پروفایل قابل استفاده نیست"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Connection lost"
+msgstr "اتصال قطع شد"
+
+#, python-format
+msgid "Reconnecting to %s…"
+msgstr "در حال اتصال دوباره به %s…"
+
+msgid "Connection failed"
+msgstr "اتصال ناموفق بود"
+
+msgid "Authentication failed"
+msgstr "احراز هویت ناموفق بود"
+
+msgid "OK"
+msgstr "تأیید"
+
+msgid "Sign-in required"
+msgstr "ورود لازم است"
+
+msgid "Complete the sign-in in your browser."
+msgstr "ورود را در مرورگر خود کامل کنید."
+
+msgid "Disconnected"
+msgstr "قطع"
+
+msgid "Waiting for authorisation…"
+msgstr "در انتظار تأیید دسترسی…"
+
+msgid "Connecting…"
+msgstr "در حال اتصال…"
+
+msgid "Connection lost, reconnecting…"
+msgstr "اتصال قطع شد، در حال اتصال دوباره…"
+
+msgid "Disconnecting…"
+msgstr "در حال قطع اتصال…"
+
+msgid "Resolving server name"
+msgstr "یافتن آدرس سرور"
+
+msgid "Opening connection"
+msgstr "باز کردن ارتباط"
+
+msgid "Contacting server"
+msgstr "تماس با سرور"
+
+msgid "Authenticating"
+msgstr "احراز هویت"
+
+msgid "Receiving settings"
+msgstr "دریافت تنظیمات"
+
+msgid "Setting up the tunnel"
+msgstr "ساخت تونل"
+
+msgid "Adding routes"
+msgstr "افزودن مسیرها"
+
+msgid "Waiting for sign-in"
+msgstr "در انتظار ورود"
+
+msgid "Starting"
+msgstr "در حال شروع"
+
+msgid "Add profile (.ovpn)"
+msgstr "افزودن پروفایل (.ovpn)"
+
+msgid "Preferences"
+msgstr "تنظیمات"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Quit"
+msgstr "خروج"
+
+msgid "No VPN profiles yet"
+msgstr "هنوز پروفایلی وجود ندارد"
+
+msgid "Import the .ovpn file from your VPN provider or administrator.\nYou can also drop the file onto this window."
+msgstr "فایل ‎.ovpn را که از ارائه‌دهنده‌ی VPN یا مدیر شبکه گرفته‌اید وارد کنید.\nمی‌توانید فایل را روی همین پنجره بکشید و رها کنید."
+
+msgid "Import profile…"
+msgstr "وارد کردن پروفایل…"
+
+msgid "Activity"
+msgstr "فعالیت"
+
+msgid "Log"
+msgstr "گزارش"
+
+msgid "Profile"
+msgstr "پروفایل"
+
+msgid "Connected for"
+msgstr "مدت اتصال"
+
+msgid "Downloaded"
+msgstr "دریافت‌شده"
+
+msgid "Uploaded"
+msgstr "ارسال‌شده"
+
+msgid "Your VPN address"
+msgstr "آدرس شما در VPN"
+
+msgid "Copy"
+msgstr "رونوشت"
+
+msgid "Save…"
+msgstr "ذخیره…"
+
+msgid "Rename…"
+msgstr "تغییر نام…"
+
+msgid "Edit configuration…"
+msgstr "ویرایش پیکربندی…"
+
+msgid "Forget saved password"
+msgstr "فراموش کردن گذرواژه‌ی ذخیره‌شده"
+
+msgid "Delete profile"
+msgstr "حذف پروفایل"
+
+msgid "Connect"
+msgstr "اتصال"
+
+msgid "Disconnect"
+msgstr "قطع اتصال"
+
+msgid "Save log"
+msgstr "ذخیره‌ی گزارش"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Server"
+msgstr "سرور"
+
+#, python-format
+msgid "… and %d more"
+msgstr "… و %d مورد دیگر"
+
+msgid "Device"
+msgstr "دستگاه"
+
+msgid "Sign-in"
+msgstr "ورود"
+
+msgid "Username and password"
+msgstr "نام کاربری و گذرواژه"
+
+msgid "Runs commands"
+msgstr "اجرای دستور"
+
+msgid "Yes, approved"
+msgstr "بله، تأیید شده"
+
+msgid "Yes, not approved yet"
+msgstr "بله، هنوز تأیید نشده"
+
+msgid "Stored in"
+msgstr "محل ذخیره"
+
+msgid "Choose an OpenVPN profile"
+msgstr "یک پروفایل OpenVPN انتخاب کنید"
+
+msgid "Import"
+msgstr "وارد کردن"
+
+msgid "OpenVPN profiles"
+msgstr "پروفایل‌های OpenVPN"
+
+msgid "All files"
+msgstr "همه‌ی فایل‌ها"
+
+msgid "Rename profile"
+msgstr "تغییر نام پروفایل"
+
+msgid "New name"
+msgstr "نام جدید"
+
+msgid "Download"
+msgstr "دریافت"
+
+msgid "Upload"
+msgstr "ارسال"
+
+msgid "Reconnecting…"
+msgstr "در حال اتصال دوباره…"
+
+msgid "Not connected"
+msgstr "متصل نیست"
+
+msgid "Open window"
+msgstr "باز کردن پنجره"
+
+msgid "Show or hide"
+msgstr "نمایش یا پنهان کردن"
+
+msgid "Private key password"
+msgstr "گذرواژه‌ی کلید خصوصی"
+
+msgid "Sign in to the VPN"
+msgstr "ورود به VPN"
+
+#, python-format
+msgid "%s credentials"
+msgstr "اطلاعات ورود %s"
+
+msgid "The server rejected the credentials. Please try again."
+msgstr "سرور اطلاعات ورود را نپذیرفت. دوباره تلاش کنید."
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Password"
+msgstr "گذرواژه"
+
+msgid "Remember in the system keyring"
+msgstr "ذخیره در حلقه‌کلید سیستم"
+
+msgid "One-time codes cannot be remembered"
+msgstr "کدهای یک‌بارمصرف قابل ذخیره نیستند"
+
+msgid "runs a program as administrator"
+msgstr "برنامه‌ای را با دسترسی مدیر اجرا می‌کند"
+
+msgid "loads native code as administrator"
+msgstr "کد بومی را با دسترسی مدیر بارگذاری می‌کند"
+
+msgid "allows scripts to run"
+msgstr "اجازه‌ی اجرای اسکریپت می‌دهد"
+
+msgid "conflicts with the management channel used by this app"
+msgstr "با کانال مدیریتی مورد استفاده‌ی این برنامه تداخل دارد"
+
+msgid "changes how the process runs"
+msgstr "نحوه‌ی اجرای فرایند را تغییر می‌دهد"
+
+msgid "writes its own log file"
+msgstr "فایل گزارش جداگانه می‌نویسد"
+
+msgid "writes files as administrator"
+msgstr "با دسترسی مدیر فایل می‌نویسد"
+
+msgid "changes the working directory"
+msgstr "پوشه‌ی کاری را تغییر می‌دهد"
+
+msgid "includes another file"
+msgstr "فایل دیگری را شامل می‌شود"
+
+msgid "Import profile"
+msgstr "وارد کردن پروفایل"
+
+msgid "Files referenced by the profile were not found next to it and were not imported:"
+msgstr "فایل‌هایی که پروفایل به آن‌ها اشاره می‌کند کنار آن پیدا نشدند و وارد نشدند:"
+
+msgid "Some referenced files are too large and were skipped."
+msgstr "برخی فایل‌های مرجع بیش از حد بزرگ بودند و رد شدند."
+
+msgid "These options were switched off because this app manages them itself:"
+msgstr "این گزینه‌ها غیرفعال شدند چون خود برنامه آن‌ها را مدیریت می‌کند:"
+
+msgid "This profile runs commands with administrator rights"
+msgstr "این پروفایل دستورهایی را با دسترسی مدیر اجرا می‌کند"
+
+msgid "Only continue if you got it from someone you trust, such as your employer or VPN provider. A malicious profile can take over this computer."
+msgstr "فقط اگر آن را از منبع مورد اعتماد (مثل سازمان یا ارائه‌دهنده‌ی VPN) گرفته‌اید ادامه دهید. یک پروفایل مخرب می‌تواند کنترل این رایانه را در دست بگیرد."
+
+msgid "I trust this profile and allow it to run these commands"
+msgstr "به این پروفایل اعتماد دارم و اجرای این دستورها را مجاز می‌کنم"
+
+msgid "Approve commands?"
+msgstr "دستورها تأیید شوند؟"
+
+msgid "Allow and connect"
+msgstr "مجاز کردن و اتصال"
+
+msgid "This profile has changed or has not been approved yet. It wants to run the following with administrator rights:"
+msgstr "این پروفایل تغییر کرده یا هنوز تأیید نشده است. می‌خواهد موارد زیر را با دسترسی مدیر اجرا کند:"
+
+msgid "Edit configuration"
+msgstr "ویرایش پیکربندی"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Start when I log in"
+msgstr "اجرا هنگام ورود به سیستم"
+
+msgid "Start minimised to the tray"
+msgstr "شروع به‌صورت کوچک‌شده در سینی سیستم"
+
+msgid "Keep running in the tray when the window is closed"
+msgstr "با بستن پنجره، در سینی سیستم فعال بماند"
+
+msgid "Desktop notifications"
+msgstr "اعلان‌های دسکتاپ"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Always use systemd-resolved"
+msgstr "همیشه از systemd-resolved استفاده شود"
+
+msgid "Leave DNS alone"
+msgstr "به DNS دست نزن"
+
+msgid "DNS handling"
+msgstr "مدیریت DNS"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "Connect automatically on start"
+msgstr "اتصال خودکار هنگام شروع"
+
+msgid "Saved passwords are kept in your system keyring."
+msgstr "گذرواژه‌های ذخیره‌شده در حلقه‌کلید سیستم نگهداری می‌شوند."
+
+msgid "No keyring available: passwords cannot be saved."
+msgstr "حلقه‌کلید در دسترس نیست؛ گذرواژه‌ها ذخیره نمی‌شوند."
+
+msgid "A graphical client for OpenVPN on Debian and Ubuntu.\nTalks to OpenVPN through its management interface."
+msgstr "کلاینت گرافیکی OpenVPN برای دبیان و اوبونتو.\nاز طریق رابط مدیریتی خود OpenVPN با آن ارتباط برقرار می‌کند."
+
+msgid "OpenVPN documentation"
+msgstr "مستندات OpenVPN"
+
+#, python-format
+msgid "No such profile: %s\n"
+msgstr "چنین پروفایلی وجود ندارد: %s\n"

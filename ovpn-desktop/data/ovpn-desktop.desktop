@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=OVPN Desktop
+Name[fa]=اتصال OVPN
+GenericName=VPN Client
+GenericName[fa]=کلاینت وی‌پی‌ان
+Comment=Graphical client for OpenVPN
+Comment[fa]=کلاینت گرافیکی برای OpenVPN
+Exec=ovpn-desktop %F
+Icon=ovpn-desktop
+Terminal=false
+Categories=Network;Security;
+Keywords=vpn;openvpn;tunnel;
+MimeType=application/x-openvpn-profile;
+StartupNotify=true

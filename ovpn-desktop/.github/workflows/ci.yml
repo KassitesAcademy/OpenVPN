@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            openvpn gettext dpkg-dev python3-gi gir1.2-gtk-3.0
+
+      - name: Unit tests (protocol parser, config scanner)
+        run: python3 -m unittest tests.test_core -v
+
+      - name: Privileged helper refusal tests
+        run: sudo env OPENVPN_BIN=/usr/sbin/openvpn python3 -m unittest tests.test_helper -v
+
+      - name: Build .deb
+        run: packaging/build-deb.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ovpn-desktop-deb
+          path: build/*.deb
